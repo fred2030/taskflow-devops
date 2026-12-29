@@ -10,6 +10,12 @@ variable "github_repo" {
   default     = "fred2030/taskflow-devops"
 }
 
+variable "github_sub_id_prefix" {
+  description = "Immutable OIDC subject prefix (repo:owner@id/name@id); see GET /repos/{owner}/{repo}/actions/oidc/customization/sub"
+  type        = string
+  default     = "repo:fred2030@116782143/taskflow-devops@1484696557"
+}
+
 variable "github_plan_role_name" {
   description = "Name of the IAM role GitHub Actions assumes for terraform plan"
   type        = string
