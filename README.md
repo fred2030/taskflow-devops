@@ -1,7 +1,7 @@
 # TaskFlow DevOps Platform
 
-[![CI/CD](https://github.com/FRED2030/taskflow-devops/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/FRED2030/taskflow-devops/actions/workflows/ci-cd.yml)
-[![Terraform](https://github.com/FRED2030/taskflow-devops/actions/workflows/terraform.yml/badge.svg)](https://github.com/FRED2030/taskflow-devops/actions/workflows/terraform.yml)
+[![CI/CD](https://github.com/fred2030/taskflow-devops/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/fred2030/taskflow-devops/actions/workflows/ci-cd.yml)
+[![Terraform](https://github.com/fred2030/taskflow-devops/actions/workflows/terraform.yml/badge.svg)](https://github.com/fred2030/taskflow-devops/actions/workflows/terraform.yml)
 
 An end-to-end, production-style DevOps project: a containerised Python API backed by
 PostgreSQL, shipped through CI/CD, deployed to AWS EKS with GitOps, provisioned with

@@ -130,7 +130,7 @@ jobs:
       - name: Update Helm values with new tag
         run: |
           sed -i "s|^  tag: .*|  tag: ${{ needs.build.outputs.tag }}|" helm/taskflow/values.yaml
-          git config user.name "FRED2030"
-          git config user.email "116782143+FRED2030@users.noreply.github.com"
+          git config user.name "fred2030"
+          git config user.email "116782143+fred2030@users.noreply.github.com"
           git commit -am "deploy: taskflow ${{ needs.build.outputs.tag }}" || echo "No change"
           git push

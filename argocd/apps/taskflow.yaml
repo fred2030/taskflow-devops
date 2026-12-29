@@ -12,7 +12,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/FRED2030/taskflow-devops.git
+    repoURL: https://github.com/fred2030/taskflow-devops.git
     targetRevision: main
     path: helm/taskflow
     helm:

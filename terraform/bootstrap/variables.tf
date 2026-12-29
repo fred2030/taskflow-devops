@@ -7,7 +7,7 @@ variable "region" {
 variable "github_repo" {
   description = "GitHub repository (owner/name) allowed to assume the plan role"
   type        = string
-  default     = "FRED2030/taskflow-devops"
+  default     = "fred2030/taskflow-devops"
 }
 
 variable "github_plan_role_name" {
