@@ -188,3 +188,13 @@ cd terraform && terraform destroy
 - Karpenter instead of the managed node group
 - Database migrations with Alembic
 - OpenTelemetry tracing
+
+## Development Workflow
+
+TaskFlow uses Git branches to manage development.
+
+- `main`: Stable production code.
+- `develop`: Integration and testing.
+- `feature/*`: New features and improvements.
+
+All changes are tested before being merged.
